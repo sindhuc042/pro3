@@ -1,0 +1,9 @@
+npm init
+npm install express
+npm index.js
+node dockerfile
+docker buildx build -y myapp .
+docker image
+docker run --name=node_app -p 30001:3000 d47f97458f97         
+docker compose up --build -v                                        
+
